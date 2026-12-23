@@ -110,6 +110,10 @@ function Home() {
         <h2 className="section-heading">News & Updates</h2>
         <ul className="news-list">
           <li>
+            <CalendarBadge date="23 Dec 2026" />
+            <span className="news-content">Paper titled <strong>"Financial Distress And The Direction Of Accrual-based Earnings Management: Evidence From Vietnam's Equity Trading Venues."</strong> of <i>Anh Hoang Thi Ngoc</i>, <i>Mrs. Huyen Giang Thi Thu</i>  and <i>Mrs. Trang Do Van</i>  has been accepted for ECONOMICS - Innovative and Economics Research Journal (Q2)! Wishing <i>Anh</i> all the best and continued success.</span>
+          </li>
+          <li>
             <CalendarBadge date="22 Sep 2026" />
             <span className="news-content">My paper titled <strong>"Fair Synthetic Tabular Data Generation via Disentangled Semantic Encoding and Large Language Models"</strong> in collaboration with <i>Mrs. Huyen Giang Thi Thu</i>  and <i>Mr. Tai Le Quy</i>  has been accepted for Discover Artificial Intelligence (Q1)!</span>
           </li>
